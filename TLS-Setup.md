@@ -25,7 +25,7 @@ class { 'bacula':
 }
 ```
 
-**Note:** this configuration encrypts *communication* only and does not encrypt the backed-up data.  If you are interested in the latest, see [PKI Setup](pki-setup).
+**Note:** this configuration encrypts *communication* only and does not encrypt the backed-up data.  If you are interested in the latest, see [[PKI Setup]].
 
 ## Certificates and Keys Setup
 
