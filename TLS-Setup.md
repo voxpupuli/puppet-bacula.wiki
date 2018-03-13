@@ -72,7 +72,7 @@ At your convenience, you may choose to build a PKI for Bacula.  In such a situat
 
 ## Configuring Diffie–Hellman key exchange
 
-To enable [forward secrecy](https://en.wikipedia.org/wiki/Forward_secrecy), use the `tls_dh_file` parameter of the `bacula` class to point to a generated Diffie–Hellman parameters file.  You can generate one using:
+To enable [forward secrecy](https://en.wikipedia.org/wiki/Forward_secrecy), use the `tls_dh_file` parameter of the `bacula` class to point to a generated Diffie-Hellman parameters file.  You can generate one using:
 
 ```puppet
 exec { 'bacula-dhparams':
