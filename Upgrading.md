@@ -1,4 +1,4 @@
-# Upgrading from older an version
+# Upgrading from an older version
 
 ## Upgrading to 5.x
 
