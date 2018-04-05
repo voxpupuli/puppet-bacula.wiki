@@ -1,4 +1,4 @@
-# Communication Encryption - NOT FINISHED - See PR [#110](https://github.com/xaque208/puppet-bacula/pull/110)
+# Communication Encryption
 
 In order to enable [communication encryption](http://www.bacula.org/5.1.x-manuals/en/main/main/Bacula_TLS_Communications.html) between the Bacula components, the `tls_*` parameters must be used.  The following example shows how these settings are set in my Bacula profile (parameter names follow the Bacula setting names detailed in the [bacula documentation](http://www.bacula.org/5.1.x-manuals/en/main/main/Bacula_TLS_Communications.html)):
 
