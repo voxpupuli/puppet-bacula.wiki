@@ -1,6 +1,6 @@
 # Communication Encryption
 
-In order to enable [communication encryption](http://www.bacula.org/5.1.x-manuals/en/main/main/Bacula_TLS_Communications.html) between the Bacula components, the `tls_*` parameters must be used.  The following example shows how these settings are set in my Bacula profile (parameter names follow the Bacula setting names detailed in the [bacula documentation](http://www.bacula.org/5.1.x-manuals/en/main/main/Bacula_TLS_Communications.html)):
+In order to enable [communication encryption](http://www.bacula.org/5.1.x-manuals/en/main/main/Bacula_TLS_Communications.html) between the Bacula components, the `tls_*` parameters must be used.  The following example shows how these settings can be used in a Bacula profile (parameter names follow the Bacula setting names detailed in the [bacula documentation](http://www.bacula.org/5.1.x-manuals/en/main/main/Bacula_TLS_Communications.html)):
 
 ```puppet
 $bacula_ssldir = "/usr/local/etc/bacula/certs"
@@ -31,7 +31,7 @@ class { 'bacula':
 
 ### Using Puppet's Public-Key Infrastructure
 
-Puppet use it's own Public-Key Infrastructure (PKI) for encrypting communication, therefore you may want to reuse this material to configure encryption.  In he example above, Bacula is configured to find keys in `/usr/local/etc/bacula/certs`.  We can copy the puppet certificates and key in this directory:
+Puppet use it's own Public-Key Infrastructure (PKI) for encrypting communication, therefore you may want to reuse this material to configure encryption.  In the above example, Bacula is configured to find keys in `/usr/local/etc/bacula/certs`.  We can copy the puppet certificates and key in this directory:
 
 ```puppet
 file { $bacula_ssldir:
@@ -68,7 +68,7 @@ file { $tls_key:
 
 ### Using another Public-Key Infrastructure
 
-At your convenience, you may choose to build a PKI for Bacula.  In such a situation, fetching the different certificates and keys from the Puppet Master will probably make sense:
+At your convenience, you may choose to build a PKI for Bacula.  In such a situation, fetching the different certificates and keys from the Puppet Master will probably make sense.
 
 ## Configuring Diffie–Hellman key exchange
 
